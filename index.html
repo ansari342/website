@@ -4,201 +4,287 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Ahsan Ansari</title>
-  <meta name="description" content="Ahsan Ansari works in product at YouTube in San Francisco, and builds side projects and takes photographs." />
-  <meta name="theme-color" content="#0e0c0b" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23ff4d2e'/><text x='50' y='72' font-family='Arial Black,Arial' font-weight='900' font-size='58' text-anchor='middle' fill='%230e0c0b'>A</text></svg>" />
+  <meta name="description" content="Product Lead, Shorts Creation at YouTube. Physics enthusiast and photographer based in San Francisco." />
+  <meta name="theme-color" content="#08080a" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230c0c0f'/><text x='50' y='67' font-family='-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif' font-weight='600' font-size='44' text-anchor='middle' fill='%23fafafa'>AA</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="grain" aria-hidden="true"></div>
-
-  <!-- Header: logo / console / menu, each in its own ruled cell -->
-  <header class="head">
-    <a href="#top" class="head__logo" aria-label="Ahsan Ansari, home">
-      <span>AA</span>
-    </a>
-    <div class="head__console mono" aria-hidden="true">
-      <span class="blink">●</span>
-      <span id="console">San Francisco — --:-- PT</span>
-    </div>
-    <nav class="head__menu mono">
-      <a href="#about">About</a>
-      <a href="#work">Work</a>
-      <a href="#photos">Photos</a>
-      <a href="#contact">Contact</a>
-      <a href="/trading/" class="head__trading">Trading</a>
+  <header class="nav-wrap">
+    <nav class="container nav" aria-label="Primary">
+      <a href="#top" class="nav__brand">Ahsan Ansari</a>
+      <div class="nav__links">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#photos" class="hide-sm">Photos</a>
+        <a href="#contact" class="nav__contact">Contact</a>
+      </div>
     </nav>
   </header>
 
-  <main id="top">
+  <main id="top" class="container main">
     <!-- Hero -->
     <section class="hero">
-      <div class="field">
-        <canvas id="field" aria-hidden="true"></canvas>
-        <p class="field__hint mono" aria-hidden="true">Move your cursor ↗</p>
+      <div class="hero__content fade-up">
+        <h1 class="hero__title">
+          <span class="hero__primary">Product at YouTube</span>
+          <span class="hero__secondary">Physics Enthusiast</span>
+          <span class="hero__secondary">Photographer</span>
+        </h1>
+        <div class="hero__links mono">
+          <a href="https://github.com/ansari342" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://aaansari.myportfolio.com" target="_blank" rel="noopener">Portfolio ↗</a>
+        </div>
       </div>
 
-      <div class="strip mono" aria-hidden="true">
-        <span>◂</span>
-        <span>37.77° N</span><span>122.42° W</span>
-        <span class="hide-sm">Product</span><span class="hide-sm">Builder</span><span class="hide-sm">Photographer</span>
-        <span>Est. 2026</span>
-        <span>▸</span>
-      </div>
-
-      <h1 class="title" id="title">
-        <span class="title__word">Ahsan</span>
-        <svg class="title__star" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 0c1.2 13.2 10.8 22.8 24 24-13.2 1.2-22.8 10.8-24 24C22.8 34.8 13.2 25.2 0 24 13.2 22.8 22.8 13.2 24 0z"/></svg>
-        <span class="title__word">Ansari</span>
-      </h1>
-
-      <div class="strip mono" aria-hidden="true">
-        <span>◂</span>
-        <span>Product by day</span>
-        <span class="hide-sm">⁂</span>
-        <span>Builder &amp; photographer by night</span>
-        <span>▸</span>
-      </div>
-    </section>
-
-    <!-- About -->
-    <section id="about" class="sec about reveal">
-      <h2 class="sec__label mono">(01) About</h2>
-      <div class="about__body">
-        <p class="about__lead">
-          I work on product at <strong>YouTube</strong> in San Francisco.
-          After hours I build small, careful apps, mostly tools for learning
-          and reciting the Quran, and I go looking for <em>good light</em> with
-          a camera.
-        </p>
-        <dl class="facts">
-          <div><dt class="mono">Currently</dt><dd>Product, YouTube</dd></div>
-          <div><dt class="mono">Based in</dt><dd>San Francisco, CA</dd></div>
-          <div><dt class="mono">Building</dt><dd>Rattil, a caption studio</dd></div>
-          <div><dt class="mono">Off hours</dt><dd>Photography</dd></div>
-        </dl>
+      <div class="hero__wave fade-up fade-up-2">
+        <canvas id="hero-wave" aria-hidden="true"></canvas>
       </div>
     </section>
 
     <!-- Work -->
-    <section id="work" class="sec work reveal">
-      <div class="sec__head">
-        <h2 class="sec__label mono">(02) Side projects</h2>
-        <a class="sec__link mono" href="https://github.com/ansari342" target="_blank" rel="noopener">github.com/ansari342 ↗</a>
+    <section id="work" class="section">
+      <div class="section__head">
+        <h2 class="section__label mono">Work</h2>
       </div>
-      <ol class="projects">
-        <li>
-          <a href="https://ansari342.github.io/Ansit/website/" target="_blank" rel="noopener">
-            <span class="p__num mono">01</span>
-            <span class="p__name">Aya</span>
-            <span class="p__desc">A calm Quran memorization app for iOS. It highlights each word as it's recited and loops verses or ranges, with a choice of a dozen reciters.</span>
-            <span class="p__tags mono">iOS · Expo · TypeScript</span>
-          </a>
-        </li>
-        <li>
-          <a href="/rattil/">
-            <span class="p__num mono">02</span>
-            <span class="p__name">Rattil</span>
-            <span class="p__desc">Turns a Quran recitation clip into a video for Shorts, Reels and TikTok. It recognises the ayahs, times the Arabic to the reciter and adds an English translation.</span>
-            <span class="p__tags mono">Web · Runs in your browser</span>
-          </a>
-        </li>
-        <li>
-          <a href="https://fermi-sigma.vercel.app" target="_blank" rel="noopener">
-            <span class="p__num mono">03</span>
-            <span class="p__name">Fermi</span>
-            <span class="p__desc">Physics, compiled. A physics model and simulation engine.</span>
-            <span class="p__tags mono">Web · Simulation</span>
-          </a>
-        </li>
-        <li>
-          <a href="https://github.com/ansari342/quran-recitation-app" target="_blank" rel="noopener">
-            <span class="p__num mono">04</span>
-            <span class="p__name">Recite</span>
-            <span class="p__desc">A dark-and-gold Quran recitation player that plays verse ranges with the Arabic text and translation in sync.</span>
-            <span class="p__tags mono">Expo Router · NativeWind</span>
-          </a>
-        </li>
-      </ol>
-    </section>
 
-    <!-- Photography -->
-    <section id="photos" class="sec photos reveal">
-      <div class="sec__head">
-        <h2 class="sec__label mono">(03) Photography</h2>
-        <a class="sec__link mono" href="https://aaansari.myportfolio.com" target="_blank" rel="noopener">aaansari.myportfolio.com ↗</a>
-      </div>
-      <!--
-        To show real photos, put the files in a /photos folder and replace each
-        <span class="frame__img ..."></span> with:
-        <img class="frame__img" src="photos/01.jpg" alt="Describe the photo" loading="lazy" />
-      -->
-      <div class="frames" tabindex="0" aria-label="Photography, scroll sideways">
-        <a class="frame" href="https://aaansari.myportfolio.com" target="_blank" rel="noopener">
-          <span class="frame__img g1"></span>
-          <span class="frame__cap mono"><span>Frame 01</span><span>#001</span></span>
-        </a>
-        <a class="frame tall" href="https://aaansari.myportfolio.com" target="_blank" rel="noopener">
-          <span class="frame__img g2"></span>
-          <span class="frame__cap mono"><span>Frame 02</span><span>#002</span></span>
-        </a>
-        <a class="frame" href="https://aaansari.myportfolio.com" target="_blank" rel="noopener">
-          <span class="frame__img g3"></span>
-          <span class="frame__cap mono"><span>Frame 03</span><span>#003</span></span>
-        </a>
-        <a class="frame tall" href="https://aaansari.myportfolio.com" target="_blank" rel="noopener">
-          <span class="frame__img g4"></span>
-          <span class="frame__cap mono"><span>Frame 04</span><span>#004</span></span>
-        </a>
-        <a class="frame" href="https://aaansari.myportfolio.com" target="_blank" rel="noopener">
-          <span class="frame__img g5"></span>
-          <span class="frame__cap mono"><span>Frame 05</span><span>#005</span></span>
-        </a>
-        <a class="frame frame--more" href="https://aaansari.myportfolio.com" target="_blank" rel="noopener">
-          <span class="more__text">See all<br />photos</span>
-          <span class="more__arrow" aria-hidden="true">↗</span>
-        </a>
+      <div class="projects">
+        <!-- 01 · Fermi -->
+        <article class="project fade-up fade-up-2">
+          <div class="diagram-frame">
+            <canvas id="fermi-diagram" class="diagram-canvas diagram-canvas--fermi" aria-label="Interactive N-body orbital physics simulation"></canvas>
+            <div class="diagram-meta diagram-meta--top-left mono">
+              <span>N-Body Field</span>
+              <span id="fermi-count" class="diagram-meta__bright">16 bodies</span>
+            </div>
+            <div class="diagram-meta diagram-meta--bottom-right">
+              <span class="diagram-hint mono hide-sm">Click or drag</span>
+              <button id="fermi-reset" type="button" class="diagram-btn mono">Reset</button>
+            </div>
+          </div>
+          <div class="project__caption">
+            <div class="project__info">
+              <h3 class="project__name">Fermi</h3>
+              <span class="project__desc">Physics simulations &amp; eval platform</span>
+            </div>
+            <a href="https://fermi.site" target="_blank" rel="noopener" class="project__link mono">fermi.site ↗</a>
+          </div>
+        </article>
+
+        <!-- 02 · Studio Three -->
+        <article class="project fade-up fade-up-3">
+          <div class="diagram-frame">
+            <canvas id="studio-diagram" class="diagram-canvas diagram-canvas--studio" aria-label="Animated audio signal flow architecture diagram"></canvas>
+            <div class="diagram-meta diagram-meta--top-left mono">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span>Signal Architecture</span>
+            </div>
+          </div>
+          <div class="project__caption">
+            <div class="project__info">
+              <h3 class="project__name">Studio Three</h3>
+              <span class="project__desc">Browser podcast studio</span>
+            </div>
+            <a href="https://theboys.space" target="_blank" rel="noopener" class="project__link mono">theboys.space ↗</a>
+          </div>
+        </article>
+
+        <!-- 03 · Strategy Lab -->
+        <article class="project fade-up fade-up-4">
+          <div class="diagram-frame">
+            <canvas id="quant-diagram" class="diagram-canvas diagram-canvas--quant" aria-label="Interactive out-of-sample backtest curve"></canvas>
+            <div class="diagram-meta diagram-meta--top-left mono">
+              <span>Out-of-Sample</span>
+              <span id="quant-readout" class="quant-val tabular-nums">Strategy +48.2%</span>
+              <span id="quant-bench" class="tabular-nums hide-sm">Baseline +21.4%</span>
+            </div>
+          </div>
+          <div class="project__caption">
+            <div class="project__info">
+              <h3 class="project__name">Strategy Lab</h3>
+              <span class="project__desc">Multi-timeframe backtester</span>
+            </div>
+            <span class="project__muted mono">Private</span>
+          </div>
+        </article>
       </div>
     </section>
 
     <!-- Experience -->
-    <section class="sec exp reveal">
-      <h2 class="sec__label mono">(04) Experience</h2>
-      <ul class="exp__list">
-        <li>
-          <span class="mono">Now</span>
-          <span class="exp__role">Product, YouTube</span>
-          <span class="mono exp__where">San Francisco</span>
-        </li>
-      </ul>
+    <section id="experience" class="section">
+      <div class="section__head">
+        <h2 class="section__label mono">Experience</h2>
+      </div>
+
+      <div class="exp-list">
+        <article class="exp-row">
+          <div class="exp-row__top">
+            <div class="exp-row__titles">
+              <span class="exp-row__company">YouTube</span>
+              <span class="exp-row__role">Product Lead, Shorts Creation</span>
+            </div>
+            <span class="exp-row__date mono">2023 — Present</span>
+          </div>
+          <p class="exp-row__summary">
+            0→1 YouTube video editor (100M+ daily users), agentic genAI creation with DeepMind &amp; Google Labs, creator partnerships, and AI provenance.
+          </p>
+        </article>
+
+        <article class="exp-row">
+          <div class="exp-row__top">
+            <div class="exp-row__titles">
+              <span class="exp-row__company">Google</span>
+              <span class="exp-row__role">Product Manager, Google Photos</span>
+            </div>
+            <span class="exp-row__date mono">2022 — 2023</span>
+          </div>
+          <p class="exp-row__summary">
+            Google One growth across Photos, Gmail, Drive, and Gemini; printing, creation &amp; storytelling, and AI-powered editing.
+          </p>
+        </article>
+
+        <article class="exp-row">
+          <div class="exp-row__top">
+            <div class="exp-row__titles">
+              <span class="exp-row__company">American Medical Association</span>
+              <span class="exp-row__role">Founding PM, AMA Innovations</span>
+            </div>
+            <span class="exp-row__date mono">2020 — 2022</span>
+          </div>
+          <p class="exp-row__summary">
+            Founding PM of the clinical tech incubator; shipped 0→1 remote patient monitoring with health system partners.
+          </p>
+        </article>
+
+        <article class="exp-row">
+          <div class="exp-row__top">
+            <div class="exp-row__titles">
+              <span class="exp-row__company">Clarify Health</span>
+              <span class="exp-row__role">Associate Product Manager</span>
+            </div>
+            <span class="exp-row__date mono">2018 — 2020</span>
+          </div>
+          <p class="exp-row__summary">
+            Early product team; built patient-facing surgical app and deep learning readmission models.
+          </p>
+        </article>
+
+        <article class="exp-row exp-row--edu">
+          <div class="exp-row__top">
+            <div class="exp-row__titles">
+              <span class="exp-row__company exp-row__company--muted">University of Michigan</span>
+              <span class="exp-row__role exp-row__role--muted">B.S.E. Biomedical Engineering · Art &amp; Design · Summa Cum Laude</span>
+            </div>
+            <span class="exp-row__date mono">2014 — 2018</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Photography -->
+    <section id="photos" class="section">
+      <div class="section__head section__head--split">
+        <h2 class="section__label mono">Photography</h2>
+        <a href="https://aaansari.myportfolio.com" target="_blank" rel="noopener" class="section__link mono">aaansari.myportfolio.com ↗</a>
+      </div>
+
+      <div class="carousel">
+        <div id="carousel-viewport" class="diagram-frame carousel__viewport">
+          <div id="carousel-track" class="carousel-track">
+            <div class="carousel-slide" data-caption="Portraiture">
+              <button type="button" data-expand class="carousel-slide__btn" aria-label="Expand monochrome close-up portrait">
+                <img src="photos/01-portrait-hood.jpg" alt="Monochrome close-up portrait" draggable="false" />
+              </button>
+            </div>
+            <div class="carousel-slide" data-caption="Portraiture">
+              <button type="button" data-expand class="carousel-slide__btn" aria-label="Expand high-contrast monochrome portrait">
+                <img src="photos/02-portrait-bw.jpg" alt="High-contrast monochrome portrait" loading="lazy" draggable="false" />
+              </button>
+            </div>
+            <div class="carousel-slide" data-caption="Light">
+              <button type="button" data-expand class="carousel-slide__btn" aria-label="Expand low-key night portrait illuminated by a single match">
+                <img src="photos/03-matchlight.jpg" alt="Low-key night portrait illuminated by a single match" loading="lazy" draggable="false" />
+              </button>
+            </div>
+            <div class="carousel-slide" data-caption="Light">
+              <button type="button" data-expand class="carousel-slide__btn" aria-label="Expand long-exposure steel-wool spark orb in dark alleyway">
+                <img src="photos/04-sparks.jpg" alt="Long-exposure steel-wool spark orb in dark alleyway" loading="lazy" draggable="false" />
+              </button>
+            </div>
+            <div class="carousel-slide" data-caption="Landscapes">
+              <button type="button" data-expand class="carousel-slide__btn" aria-label="Expand misty mountain range above treeline">
+                <img src="photos/05-mountains.jpg" alt="Misty mountain range above treeline" loading="lazy" draggable="false" />
+              </button>
+            </div>
+            <div class="carousel-slide" data-caption="Landscapes">
+              <button type="button" data-expand class="carousel-slide__btn" aria-label="Expand night stereographic tiny planet cityscape">
+                <img src="photos/06-tinyplanet.jpg" alt="Night stereographic tiny planet cityscape" loading="lazy" draggable="false" />
+              </button>
+            </div>
+          </div>
+
+          <button id="carousel-prev" type="button" class="carousel-btn carousel-btn--prev" aria-label="Previous photo">←</button>
+          <button id="carousel-next" type="button" class="carousel-btn carousel-btn--next" aria-label="Next photo">→</button>
+        </div>
+
+        <div class="carousel__controls">
+          <div class="carousel__segs" role="tablist" aria-label="Photo slides">
+            <button type="button" class="carousel-seg" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" class="carousel-seg" aria-current="false" aria-label="Slide 2"></button>
+            <button type="button" class="carousel-seg" aria-current="false" aria-label="Slide 3"></button>
+            <button type="button" class="carousel-seg" aria-current="false" aria-label="Slide 4"></button>
+            <button type="button" class="carousel-seg" aria-current="false" aria-label="Slide 5"></button>
+            <button type="button" class="carousel-seg" aria-current="false" aria-label="Slide 6"></button>
+          </div>
+          <div class="carousel__meta mono">
+            <span id="carousel-label">Portraiture</span>
+            <span id="carousel-count" class="carousel__count tabular-nums">01 / 06</span>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- Contact -->
-    <section id="contact" class="cta">
-      <div class="strip mono" aria-hidden="true">
-        <span>◂</span><span>(05) Contact</span><span class="hide-sm">Open to good ideas</span><span>▸</span>
+    <section id="contact" class="section section--compact">
+      <div class="section__head">
+        <h2 class="section__label mono">Contact</h2>
       </div>
-      <a class="cta__big" href="https://www.linkedin.com/" target="_blank" rel="noopener">
-        <span class="cta__line"><span>Say</span></span>
-        <span class="cta__line cta__line--b"><span>Hello</span><span class="cta__arrow" aria-hidden="true">↗</span></span>
-      </a>
-      <ul class="cta__links mono">
-        <li><a href="https://github.com/ansari342" target="_blank" rel="noopener">GitHub</a></li>
-        <!-- TODO: replace with your LinkedIn profile URL (also used by the big "Say hello" link above) -->
-        <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://aaansari.myportfolio.com" target="_blank" rel="noopener">Photography</a></li>
-      </ul>
+      <div class="contact">
+        <p class="contact__note">Based in San Francisco.</p>
+        <div class="contact__links mono">
+          <a href="mailto:ansari342@gmail.com" class="contact__email">ansari342@gmail.com ↗</a>
+          <a href="https://www.linkedin.com/in/ahsan-ansari-9ba606164/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+      </div>
     </section>
+
+    <!-- Footer -->
+    <footer class="footer mono">
+      <span>© <span id="year"></span> Ahsan Ansari</span>
+      <div class="footer__links">
+        <a href="https://github.com/ansari342" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://aaansari.myportfolio.com" target="_blank" rel="noopener">Portfolio</a>
+        <a href="https://www.linkedin.com/in/ahsan-ansari-9ba606164/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </footer>
   </main>
 
-  <footer class="foot mono">
-    <span>© <span id="year"></span> Ahsan Ansari</span>
-    <span class="hide-sm">Made in San Francisco</span>
-    <a href="#top">Back to top ↑</a>
-  </footer>
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo preview">
+    <div class="lightbox__inner">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox__bar mono">
+        <span id="lightbox-cap"></span>
+        <div class="lightbox__actions">
+          <a href="https://aaansari.myportfolio.com" target="_blank" rel="noopener">Full portfolio ↗</a>
+          <button id="lightbox-close" type="button">Close (Esc)</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
